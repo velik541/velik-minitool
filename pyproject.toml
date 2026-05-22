@@ -1,0 +1,12 @@
+[project]
+name = "velik-cyber-toolkit"
+version = "2.0.0"
+description = "Defensive Python toolkit for networking, Linux, logs, cybersecurity learning, and AI-assisted analysis."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Velik" }
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
